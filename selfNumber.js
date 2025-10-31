@@ -7,7 +7,7 @@ function d(n) {
     return sum;
 }
 
-const MAX = 50000;
+const MAX = 5000;
 
 let hasGenerator = new Array(MAX + 1).fill(false);
 
